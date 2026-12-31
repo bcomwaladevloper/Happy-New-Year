@@ -103,8 +103,8 @@ window.WISH_DATA = {
 window.WISH_DATA = {
   brand: 'SaklinCodes Gifts',
   music: 'assets/until%20I%20found%20you.mp3',
-  defaultTo: 'Hayati 🥀🤍',
-  defaultFrom: 'Saklin',
+  defaultTo: 'Anshika🥀🤍',
+  defaultFrom: 'Arsad',
 
   cover: {
     photo: 'assets/cover.jpg',
